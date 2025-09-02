@@ -1,0 +1,96 @@
+.section1{
+    
+    height: 46rem;
+}
+.logo1{
+    width:500px;
+    height: auto;
+    margin-left: 7%;
+}
+
+.titre1{
+   color: white;
+   font-size: 2em;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.article1{
+    background-color: blue;
+    display: flex;
+    line-height: 1.4;
+    white-space: 100;
+    flex-direction: c;
+    margin-bottom: 100%;
+}
+.présentation{
+    font-size:25px;
+    margin-left: 3%;
+}
+p{
+    font-size: 25px;
+    color: white;
+    line-height: 1.4;
+}
+.tests{
+    font-size: 1.2em;
+    background-color: rgb(222, 9, 9);
+    border-radius: 10px;
+    color:white;
+    background: cover;    
+    
+}
+.brochure{
+padding-top: 1% ;
+padding-left: 10%;    
+}
+.carte{
+    padding-left: 13%;
+}
+.bulletin{
+    padding-left: 13%;
+}
+.photogroupe{
+    width:650px;
+    height: 736px;
+}
+.footerbas{
+display: flex;
+justify-content: space-around;
+background-color: rgba(61, 59, 59,1);
+color: white;
+
+
+}
+.colonne1{
+    line-height: 1.4;
+    margin-top: 2%;
+    height: px;
+    width: px;
+  
+}
+.logobas{
+    width: 500px;
+    height: 100px;
+    margin-top: 2%;
+}
+.quisommenous{
+    width: 200px;
+    height: 200px;
+    font-size: 25px;
+    color: blue;
+}
+.colonne2{
+line-height: 1.4;
+
+}
+button{
+    height: 70px;
+    width: 270px;
+}
+h2{
+    font-size: 30px;
+    color: white;
+    text-decoration: underline;
+}
+.contact-{
+    border-radius: 10px;
+}

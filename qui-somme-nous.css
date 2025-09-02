@@ -1,0 +1,84 @@
+.qualiopi{
+    height: 200px;
+    width: 300px;
+}
+.qui-somme{
+    justify-content: space-around;
+    display: flex;
+    font-size: 24px;
+
+    
+}
+.nos-certifications{
+    display: flex;
+    font-size: 26px;
+}
+span{
+    font-size: 30px;
+    text-decoration:none;
+    color:gray
+}
+.color-gray{
+    background-color: rgba(206, 206, 206,0.5);
+}
+h1{
+    text-decoration: underline;
+    font-size: 40px;
+}
+.colonne-3{
+margin-top: 5%;
+font-size: 22px;
+display: flex;
+}
+.presentation{
+    height: 300px;
+    
+}
+
+.youtube{ 
+    display: flex;
+    justify-content: space-around;
+    height: 0 auto;
+}
+.footerbas{
+background-color: rgba(61, 59, 59,1);
+display: flex;
+color:white ;
+font-size: 25px;
+justify-content: space-around;
+
+}
+.colonne1{
+    line-height: 1.4;
+    margin-top: 2%;
+    height: px;
+    width: px;
+  
+}
+.logobas{
+    width: 500px;
+    height: 100px;
+    margin-top: 2%;
+}
+.quisommenous{
+    width: 200px;
+    height: 200px;
+    font-size: 25px;
+    color: blue;
+}
+.colonne2{
+line-height: 1.4;
+
+}
+button{
+    height: 70px;
+    width: 270px;
+}
+h2{
+    font-size: 30px;
+    color: white;
+    text-decoration: underline;
+}
+.contact-{
+    border-radius: 10px;
+}
